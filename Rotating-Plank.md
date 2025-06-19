@@ -4,7 +4,7 @@ A 2x1 wooden trap that swings downward when stepped on, flipping the victim into
 
 Even lightweight blocks like snow or carpet won’t stop it from triggering. Any mob, item, or player stepping on either side will activate the rotation based on where they touched it.
 
-### Usage:
+### Setup:
 
 * Place it on flat ground with two empty spaces (one for the plank, one for its extension).
 
