@@ -1,22 +1,26 @@
 ### Overview:
 
-It's a 2x1 plank that rotates based on which direction you stepped on, even if there are some thin blocks above like carpets or snow.
+A 2x1 wooden trap that swings downward when stepped on, flipping the victim into whatever lies below—spikes, pits, or worse.
 
-Any mob or even dropped items can activate it.
+Even lightweight blocks like snow or carpet won’t stop it from triggering. Any mob, item, or player stepping on either side will activate the rotation based on where they touched it.
 
-### Setup:
+### Usage:
 
-* There must be free space to place it
-* No blocks should be on top of the 2 blocks of the plank or it won't rotate
+* Place it on flat ground with two empty spaces (one for the plank, one for its extension).
+
+* Avoid placing solid blocks on top—otherwise, it won’t rotate.
 
 ### Reset:
 
-* You can trigger the rotation by using the block with the hands
+* Use the plank with your hand to manually reset it back into place after activation.
 
 ### In-Game Footage:
 
+![rotating_plank_1](https://github.com/user-attachments/assets/9d121f47-5741-48eb-8a41-b9c6fd88e20c)
+
 ### Crafting Recipe:
 
+![rotating_plank_recipe](https://github.com/user-attachments/assets/fa353edc-013d-4d86-903f-87f52b2a8696)
 
 
 
