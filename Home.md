@@ -4,6 +4,6 @@
 
 This mod adds traps that can help you detect or retain players and mobs.
 
-Here you can find all the information about the traps, structures, and more.
+Here you can find all the information about the traps, items, and more.
 
 ## Download
