@@ -2,7 +2,7 @@
 
 ### [Crafting Recipes]()
 
-### Traps
+### Blocks/Traps
 
 ### Items
 
