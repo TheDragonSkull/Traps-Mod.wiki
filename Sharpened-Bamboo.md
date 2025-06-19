@@ -21,3 +21,5 @@ Use **Shears** on a fully grown bamboo block to convert it into a Sharpened Bamb
 * The bamboo’s age determines the damage of the trap.
 
 * Can be placed on the same blocks as the bamboo.
+
+### In-Game Footage:
