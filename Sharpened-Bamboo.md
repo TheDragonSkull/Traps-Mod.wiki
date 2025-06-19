@@ -23,3 +23,7 @@ Use **Shears** on a fully grown bamboo block to convert it into a Sharpened Bamb
 * Can be placed on the same blocks as the bamboo.
 
 ### In-Game Footage:
+
+![sharpened_bamboo_1](https://github.com/user-attachments/assets/7247a84d-0a77-430d-893c-3c18f6aa6999)
+
+![sharpened_bamboo_2](https://github.com/user-attachments/assets/444093d9-82fb-47a7-9717-54618322a244)
