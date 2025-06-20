@@ -6,7 +6,7 @@ Its appearance matches the plank type it was before converting it.
 
 ### Behavior:
 
-* Stepping or falling on it triggers a creaking sound, with the volume and pitch depending on the entity:
+* Stepping or falling on it triggers a creaking sound (even if there are thin blocks like carpets on top), with the volume and pitch depending on the entity:
 
   * Players or mobs: louder creak.
 
