@@ -10,6 +10,8 @@
 
 * [Nightingale Floor](https://github.com/TheDragonSkull/Traps-Mod/wiki/Nightingale-Floor)
 
+* [Fake Floor](https://github.com/TheDragonSkull/Traps-Mod/wiki/Fake-Floor)
+
 ### Items
 
 * [Claw Hammer](https://github.com/TheDragonSkull/Traps-Mod/wiki/Claw-Hammer)
