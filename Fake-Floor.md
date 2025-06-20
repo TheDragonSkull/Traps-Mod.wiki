@@ -1,6 +1,6 @@
 ### Overview:
 
-Its thin block made of sticks or bamboo can be placed like trapdoors: top-half or bottom-half , giving builders flexibility to integrate it into natural-looking terrain or custom trap designs.
+It's a thin block made of sticks or bamboo can be placed like trapdoors: top-half or bottom-half , giving builders flexibility to integrate it into natural-looking terrain or custom trap designs.
 
 ### Behavior:
 
