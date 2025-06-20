@@ -10,3 +10,4 @@
 
 ### Items
 
+* [Claw Hammer](https://github.com/TheDragonSkull/Traps-Mod/wiki/Claw-Hammer)
