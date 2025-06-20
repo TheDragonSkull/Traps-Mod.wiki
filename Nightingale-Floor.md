@@ -28,3 +28,4 @@ Its appearance matches the plank type it was before converting it.
 
 ### In-Game Footage:
 
+![nightingale_floor_1](https://github.com/user-attachments/assets/1eeffe6c-8208-4156-bcee-cedee9549d26)
