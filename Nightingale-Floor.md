@@ -24,7 +24,7 @@ Its appearance matches the plank type it was before converting it.
 
 ### Obtaining:
 
-* Right-click any wooden plank block with the Hammer while holding 6 Iron Nuggets in either hand.
+* Right-click any wooden plank block with the new [Claw hammer](https://github.com/TheDragonSkull/Traps-Mod/wiki/Claw-Hammer) while holding 6 Iron Nuggets in either hand.
 
 ### In-Game Footage:
 
