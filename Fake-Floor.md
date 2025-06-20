@@ -17,4 +17,5 @@ It's a thin block made of sticks or bamboo can be placed like trapdoors: top-hal
 
 ![fake_floor_1](https://github.com/user-attachments/assets/05f4ccbd-66ba-4f0d-af30-f43248edfcc4)
 
+![fake_floor_2](https://github.com/user-attachments/assets/5b195e6d-16c9-4cbf-b1e0-bb86edc2b457)
 
