@@ -15,4 +15,6 @@ It's a thin block made of sticks or bamboo can be placed like trapdoors: top-hal
 
 ### In-Game Footage:
 
+![fake_floor_1](https://github.com/user-attachments/assets/05f4ccbd-66ba-4f0d-af30-f43248edfcc4)
+
 
