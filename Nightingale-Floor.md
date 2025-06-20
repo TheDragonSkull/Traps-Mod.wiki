@@ -20,6 +20,8 @@ Its appearance matches the plank type it was before converting it.
 
 * Can react to redstone inputs, and it plays a creaking sound once (but does not output redstone in this case).
 
+* When broken, it will drop 1-3 iron nuggets.
+
 ### Obtaining:
 
 * Right-click any wooden plank block with the Hammer while holding 6 Iron Nuggets in either hand.
