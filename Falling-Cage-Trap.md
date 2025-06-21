@@ -20,7 +20,7 @@ Unlike typical traps, this one is entirely player-constructed using specific blo
 
 ### Behavior:
 
-* As the [Strong Chain]() is broken or removed by any means, it will trigger the following:
+* As the [Strong Chain]() is broken, removed or pushed by any means, it will trigger the following:
 
   * The fence below the chain that acted as a support will break and drop no item.
   * Every ~20 ticks (~1 second), one layer of the structure turns into falling blocks, replicating natural gravity behavior (like sand or gravel).
