@@ -30,3 +30,7 @@ Unlike typical traps, this one is entirely player-constructed using specific blo
 * When the chain is broken, an invisible block that manages all the falling blocks will be generated at the center of the trap and will disappear when the whole trap is converted to falling blocks.
 
 * For better response, make sure there is enough vertical space below the structure to allow all blocks to fall freely.
+
+### In-Game Footage:
+
+![cage_trap_1](https://github.com/user-attachments/assets/699d6191-9d36-4087-a3f6-d8b2874e43f0)
