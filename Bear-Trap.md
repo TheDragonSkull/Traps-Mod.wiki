@@ -20,3 +20,11 @@ It can be armed, buried, and selectively operated by its owner.
   * Buried traps have no collision and cannot be broken directly.
 
 * If the block below is broken, the trap will also break and drop as an item.
+
+### Behavior:
+
+* When set, the trap will snap shut upon detecting any mob, player or item entity in **its center**.
+
+* If the entity trapped is a player wearing leggings, it will receive less damage.
+
+* Walking along the outer edge of the trap while it's armed will deal **continuous damage**.
