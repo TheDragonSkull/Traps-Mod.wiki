@@ -17,3 +17,9 @@ Unlike typical traps, this one is entirely player-constructed using specific blo
 * When the [Strong Chain]() is placed a message will pop up telling if the trap is correctly detected and set up.
 
 ![cage_trap_legend](https://github.com/user-attachments/assets/238b97fb-c30d-4dab-9cb1-eb45a7cbaf7f)
+
+### Technical limitations:
+
+* When the chain is broken, an invisible block that manages all the falling blocks will be generated at the center of the trap and will disappear when the whole trap is converted to falling blocks.
+
+* For better response, make sure there is enough vertical space below the structure to allow all blocks to fall freely.
