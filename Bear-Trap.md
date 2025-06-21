@@ -19,7 +19,7 @@ It can be armed, buried, and selectively operated by its owner.
   * Can only be buried on blocks with the [*buryable_on*](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap#misc) tag.
   * Buried traps have no collision and cannot be broken directly (unless breaking the block below).
 
-* The trap can interact with various items to make [*variants*](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap#misc) of the trap, ginving
+* The trap can interact with various items to make [*variants*](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap#misc) of the trap, changing the outcome after triggering.
 
 * If the block below is broken, the trap will also break and drop as an item.
 
