@@ -4,7 +4,7 @@ It's a thin block made of sticks or bamboo can be placed like trapdoors: top-hal
 
 ### Behavior:
 
-* The floor doesn't break instantly, only after an entity remains on top for a short time (about one second).
+* The floor doesn't break instantly, only after an entity remains on top for a short time (about half a second).
 * When a fake floor is broken, all adjacent Fake Floors (any type) at the same level will also instantly break.
 * It will not drop as an item when broken.
 
