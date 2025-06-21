@@ -41,13 +41,15 @@ It can be armed, buried, and selectively operated by its owner.
 <details>
   <summary>List of the "buryable_on" blocks:</summary>
 
-  - Grass Block  
-  - Dirt  
-  - Sand  
-  - Gravel  
-  - Podzol  
-  - Coarse Dirt  
-  *(and more...)*
+  - Any type of sand  
+  - Any type of dirt
+  - Any type of nylium
+  - Soul sand
+  - Soul soil
+  - Gravel
+  - Suspicious gravel
+  - Snow block
+
 </details>
 
 
