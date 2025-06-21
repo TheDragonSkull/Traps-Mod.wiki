@@ -12,6 +12,8 @@
 
 * [Fake Floor](https://github.com/TheDragonSkull/Traps-Mod/wiki/Fake-Floor)
 
+* [Strong Chain](https://github.com/TheDragonSkull/Traps-Mod/wiki/Strong-Chain)
+
 * [Falling Cage](https://github.com/TheDragonSkull/Traps-Mod/wiki/Falling-Cage-Trap)
 
 ### Items
