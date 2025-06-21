@@ -16,7 +16,7 @@
 
 * [Falling Cage](https://github.com/TheDragonSkull/Traps-Mod/wiki/Falling-Cage-Trap)
 
-* [Bear Trap]()
+* [Bear Trap](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap)
 
   * [TNT]()
   * [Fireworks]()
