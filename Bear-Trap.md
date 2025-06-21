@@ -8,7 +8,15 @@ It can be armed, buried, and selectively operated by its owner.
 
 * The trap is placed closed by default, and the player who places the trap becomes the "owner".
 
-* Setting/Closing the trap:
+* Setting/Closing:
 
-  * Shift + Right Click (empty handed) to open or close the trap.
+  * Shift + Right-Click (empty handed) to open or close the trap.
   * Only the "owner" of the trap can open it once it's placed but any player can close it.
+
+* Burying:
+
+  * Right-Click with a shovel while the trap is open to bury it.
+  * Can only be buried on blocks with the [*buryable_on*]() tag.
+  * Buried traps have no collision and cannot be broken directly.
+
+* If the block below is broken, the trap will also break and drop as an item.
