@@ -57,9 +57,7 @@ It can be armed, buried, and selectively operated by its owner.
 <details>
   <summary>List of the trap "variants":</summary>
 
-  - Any type of sand  
-  - Any type of dirt
-  - Any type of nylium
+  -COPIAR LO DEL SIDEBAR CUANDO TENGA TODOS LOS LINKS
 
 </details>
 
