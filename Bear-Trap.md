@@ -16,7 +16,7 @@ It can be armed, buried, and selectively operated by its owner.
 * Burying:
 
   * Right-Click with a shovel while the trap is open to bury it.
-  * Can only be buried on blocks with the *[*buryable_on*](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap#misc) tag.
+  * Can only be buried on blocks with the [*buryable_on*](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap#misc) tag.
   * Buried traps have no collision and cannot be broken directly (unless breaking the block below).
 
 * If the block below is broken, the trap will also break and drop as an item.
