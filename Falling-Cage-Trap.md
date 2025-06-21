@@ -18,6 +18,13 @@ Unlike typical traps, this one is entirely player-constructed using specific blo
 
 ![cage_trap_legend](https://github.com/user-attachments/assets/238b97fb-c30d-4dab-9cb1-eb45a7cbaf7f)
 
+### Behavior:
+
+* As the [Strong Chain]() is broken or removed by any means, it will trigger the following:
+
+  * The fence below the chain that acted as a support will break and drop no item.
+  * Every ~20 ticks (~1 second), one layer of the structure turns into falling blocks, replicating natural gravity behavior (like sand or gravel).
+
 ### Technical limitations:
 
 * When the chain is broken, an invisible block that manages all the falling blocks will be generated at the center of the trap and will disappear when the whole trap is converted to falling blocks.
