@@ -19,6 +19,8 @@ It can be armed, buried, and selectively operated by its owner.
   * Can only be buried on blocks with the [*buryable_on*](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap#misc) tag.
   * Buried traps have no collision and cannot be broken directly (unless breaking the block below).
 
+* The trap can interact with various items to make [*variants*]() of the trap, ginving
+
 * If the block below is broken, the trap will also break and drop as an item.
 
 ### Behavior:
@@ -49,6 +51,15 @@ It can be armed, buried, and selectively operated by its owner.
   - Gravel
   - Suspicious gravel
   - Snow block
+
+</details>
+
+<details>
+  <summary>List of the trap "variants":</summary>
+
+  - Any type of sand  
+  - Any type of dirt
+  - Any type of nylium
 
 </details>
 
