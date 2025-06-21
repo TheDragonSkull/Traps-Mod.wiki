@@ -25,6 +25,14 @@ It can be armed, buried, and selectively operated by its owner.
 
 * When set, the trap will snap shut upon detecting any mob, player or item entity in **its center**.
 
-* If the entity trapped is a player wearing leggings, it will receive less damage.
-
 * Walking along the outer edge of the trap while it's armed will deal **continuous damage**.
+
+* Effects:
+
+  * Deals damage instantly on trigger.
+  * If the trapped entity is a player wearing leggings, it will receive less damage.
+  * If the trapped entity is a mob, while trapped, will become persistent (won't despawn).
+  * The trapped entity won't be able to move and its only way to escape is by breaking the trap (or the block below) or making the owner open it.
+
+* When opened after triggering, the trapped entity is released, giving it 2 seconds of invulnerability to avoid instant retraps or extra damage.
+
