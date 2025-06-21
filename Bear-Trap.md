@@ -16,7 +16,7 @@ It can be armed, buried, and selectively operated by its owner.
 * Burying:
 
   * Right-Click with a shovel while the trap is open to bury it.
-  * Can only be buried on blocks with the [*buryable_on*]() tag.
+  * Can only be buried on blocks with the **buryable_on* tag.
   * Buried traps have no collision and cannot be broken directly (unless breaking the block below).
 
 * If the block below is broken, the trap will also break and drop as an item.
@@ -35,4 +35,19 @@ It can be armed, buried, and selectively operated by its owner.
   * The trapped entity won't be able to move and its only way to escape is by breaking the trap (or the block below) or making the owner open it.
 
 * When opened after triggering, the trapped entity is released, giving it 2 seconds of invulnerability to avoid instant retraps or extra damage.
+
+### Misc:
+
+<details>
+  <summary>List of the "buryable_on" blocks:</summary>
+
+  - Grass Block  
+  - Dirt  
+  - Sand  
+  - Gravel  
+  - Podzol  
+  - Coarse Dirt  
+  *(and more...)*
+</details>
+
 
