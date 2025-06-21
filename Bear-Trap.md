@@ -63,4 +63,10 @@ It can be armed, buried, and selectively operated by its owner.
 
 </details>
 
+### Crafting Recipe:
 
+![bear_trap_recipe](https://github.com/user-attachments/assets/fa51fe35-2499-4aed-ba45-e469f6091363)
+
+### In-Game Footage:
+
+![bear_trap_base](https://github.com/user-attachments/assets/069d3a90-427d-40a6-8410-f3bd7948fcef)
