@@ -16,6 +16,17 @@
 
 * [Falling Cage](https://github.com/TheDragonSkull/Traps-Mod/wiki/Falling-Cage-Trap)
 
+* [Bear Trap]()
+
+  * [TNT]()
+  * [Fireworks]()
+  * [Fire Charge]()
+  * [Redstone]()
+  * [Lightning Rod]()
+  * [Food]()
+  * [Ender Pearl]()
+  * [Potions]()
+
 ### Items
 
 * [Claw Hammer](https://github.com/TheDragonSkull/Traps-Mod/wiki/Claw-Hammer)
