@@ -21,7 +21,7 @@
   * [TNT](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-TNT-variant)
   * [Fireworks](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Fireworks-variant)
   * [Fire Charge](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Fire-Charge-Variant)
-  * [Redstone]()
+  * [Redstone](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Redstone-Variant)
   * [Lightning Rod]()
   * [Food]()
   * [Ender Pearl]()
