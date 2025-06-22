@@ -37,6 +37,10 @@ When baited with a food item, the trap lures nearby animals, similar to when the
 
 </details>
 
+### Notes:
+
+Keep in mind any mob trapped will become persistent and won't despawn, so feel free to leave the trap and keep checking if something took the bait!
+
 ### In-Game Footage:
 
 
