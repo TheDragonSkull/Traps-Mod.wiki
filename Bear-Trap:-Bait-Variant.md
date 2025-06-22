@@ -6,6 +6,8 @@ When baited with a food item, the trap lures nearby animals, similar to when the
 
 * The trap attracts nearby mobs within an 8-block radius based on the food used on the trap.
 
+* If the trap is baited, armed, and placed in a biome where a compatible mob can naturally spawn (based on the food item placed in the trap), it has a very small chance (1/1000 ticks) to summon one such mob automatically (once per item).
+
 ### Supported mobs and bait
 
 <details>
