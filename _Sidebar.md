@@ -19,7 +19,7 @@
 * [Bear Trap](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap)
 
   * [TNT](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-TNT-variant)
-  * [Fireworks]()
+  * [Fireworks](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Fireworks-variant)
   * [Fire Charge]()
   * [Redstone]()
   * [Lightning Rod]()
