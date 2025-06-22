@@ -37,4 +37,8 @@ When baited with a food item, the trap lures nearby animals, similar to when the
 
 </details>
 
+### In-Game Footage:
+
+
+
 
