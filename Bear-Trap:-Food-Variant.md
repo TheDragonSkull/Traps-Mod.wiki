@@ -1,0 +1,40 @@
+### Overview: 
+
+When baited with a food item, the trap lures nearby animals, similar to when the player holds a tempt item near an animal, attracting mobs toward it automatically.
+
+### Behavior:
+
+* The trap attracts nearby mobs within an 8-block radius based on the food used on the trap.
+
+### Supported mobs and bait
+
+<details>
+  <summary>List of Mob -> Bait:</summary>
+
+* Cow -> Wheat  
+* Sheep -> Wheat  
+* Pig -> Carrot, Potato, Beetroot  
+* Chicken -> Wheat Seeds, Melon Seeds, Pumpkin Seeds, Beetroot Seeds, Torchflower Seeds, Pitcher Pod  
+* Rabbit -> Carrot, Golden Carrot, Dandelion  
+* Cat -> Cod, Salmon  
+* Ocelot -> Cod, Salmon  
+* Panda -> Bamboo  
+* Horse -> Golden Carrot, Golden Apple, Enchanted Golden Apple  
+* Mule -> Golden Carrot, Golden Apple, Enchanted Golden Apple  
+* Donkey -> Golden Carrot, Golden Apple, Enchanted Golden Apple  
+* Turtle -> Seagrass  
+* Parrot -> Wheat Seeds, Melon Seeds, Pumpkin Seeds, Beetroot Seeds, Torchflower Seeds, Pitcher Pod  
+* Fox -> Sweet Berries, Glow Berries  
+* Goat -> Wheat  
+* Frog -> Slime Ball  
+* Tadpole -> Slime Ball  
+* Axolotl -> Tropical Fish Bucket  
+* Bee -> Any flower (`#minecraft:flowers`)  
+* Camel -> Cactus  
+* Llama -> Wheat, Hay Block  
+* Piglin -> Gold Ingot  
+* Wolf -> Chicken, Beef, Mutton  
+
+</details>
+
+
