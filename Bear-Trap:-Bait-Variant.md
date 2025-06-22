@@ -45,6 +45,7 @@ Keep in mind any mob trapped will become persistent and won't despawn, so feel f
 
 ### In-Game Footage:
 
+![bear_trap_bait](https://github.com/user-attachments/assets/4159d448-b880-4c4b-a943-ef3e5f2a0568)
 
 
 
