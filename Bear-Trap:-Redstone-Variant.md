@@ -16,3 +16,5 @@ With a Redstone Block inserted, the trap becomes a redstone signal emitter that 
 
 ### In-Game Footage:
 
+![bear_trap_redstone](https://github.com/user-attachments/assets/77ab8a39-01bb-48ba-810e-a36017ca24df)
+
