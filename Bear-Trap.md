@@ -35,6 +35,7 @@ It can be armed, buried, and selectively operated by its owner.
   * If the trapped entity is a player wearing leggings, it will receive less damage.
   * If the trapped entity is a mob, while trapped, will become persistent (won't despawn).
   * The trapped entity won't be able to move and its only way to escape is by breaking the trap or making the owner open it.
+  * Tamed animals won't get stuck in the trap but will still trigger it and take damage.
 
 * When opened after triggering, the trapped entity is released, giving it 2 seconds of invulnerability to avoid instant retraps or extra damage.
 
