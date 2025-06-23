@@ -7,3 +7,5 @@ This mod adds traps that can help you detect or retain players and mobs.
 Here you can find all the information about the traps, items, and more.
 
 ## Download
+
+[![CurseForge Versions](https://cf.way2muchnoise.eu/versions/1292668.svg)](https://www.curseforge.com/minecraft/mc-mods/thedragons-traps)
