@@ -8,4 +8,8 @@ Placing an Ender Pearl in the trap causes it to interact with the owner's telepo
 
 * The ender pearl is only thrown if there’s empty space adjacent to the trap (for the player to teleport).
 
+### In-Game Footage:
+
+
+
 
