@@ -14,13 +14,11 @@ Even lightweight blocks like snow or carpet won’t stop it from triggering. Any
 
 * Use the plank with your hand to manually reset it back into place after activation.
 
-### In-Game Footage:
-
-![rotating_plank_1](https://github.com/user-attachments/assets/9d121f47-5741-48eb-8a41-b9c6fd88e20c)
-
 ### Crafting Recipe (It's coarse dirt, not normal dirt):
 
 ![rotating_plank_recipe](https://github.com/user-attachments/assets/fa353edc-013d-4d86-903f-87f52b2a8696)
 
+### In-Game Footage:
 
+![rotating_plank_1](https://github.com/user-attachments/assets/9d121f47-5741-48eb-8a41-b9c6fd88e20c)
 
