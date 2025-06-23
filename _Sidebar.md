@@ -25,7 +25,7 @@
   * [Lightning Rod](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Lightning-Variant)
   * [Bait](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Bait-Variant)
   * [Ender Pearl](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Ender-Pearl-Variant)
-  * [Potions]()
+  * [Potions](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Potion-Variant)
 
 ### Items
 
