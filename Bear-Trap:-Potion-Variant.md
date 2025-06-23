@@ -12,4 +12,5 @@ Throws the inserted potion when triggered, applying its effects to nearby entiti
 
 ### In-Grame Footage:
 
+![bear_trap_potions](https://github.com/user-attachments/assets/dcfffdd7-e574-478e-99d8-a250112794fc)
 
