@@ -58,7 +58,14 @@ It can be armed, buried, and selectively operated by its owner.
 <details>
   <summary>List of the trap "variants":</summary>
 
-  -COPIAR LO DEL SIDEBAR CUANDO TENGA TODOS LOS LINKS
+  * [TNT](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-TNT-variant)
+  * [Fireworks](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Fireworks-variant)
+  * [Fire Charge](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Fire-Charge-Variant)
+  * [Redstone](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Redstone-Variant)
+  * [Lightning Rod](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Lightning-Variant)
+  * [Bait](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Bait-Variant)
+  * [Ender Pearl](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Ender-Pearl-Variant)
+  * [Potions](https://github.com/TheDragonSkull/Traps-Mod/wiki/Bear-Trap:-Potion-Variant)
 
 </details>
 
