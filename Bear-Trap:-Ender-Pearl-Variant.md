@@ -1,6 +1,6 @@
 ### Overview:
 
-Placing an Ender Pearl in the trap causes it to interact with the owner's teleportation ability.
+Placing an Ender Pearl in the trap causes it to teleport the owner of the trap.
 
 ### Behavior:
 
