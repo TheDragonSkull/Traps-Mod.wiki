@@ -10,6 +10,7 @@ Placing an Ender Pearl in the trap causes it to teleport the owner of the trap.
 
 ### In-Game Footage:
 
+![bear_trap_ender_pearl](https://github.com/user-attachments/assets/bd5605ae-b186-4559-8852-2bffcd8c831e)
 
 
 
